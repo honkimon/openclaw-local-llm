@@ -188,6 +188,6 @@ MIT - use freely, commercially or personally.
 
 ## Credits
 
-Created by: Clawberinbot & Ryan  
+Created by: Clawberinbot & honkimon  
 Built with: OpenClaw skill-creator  
 Tested on: LM Studio with Qwen 2.5 Coder 14B
